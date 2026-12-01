@@ -87,7 +87,7 @@ PORTFOLIO = [
     {"name": "MAYUR UNIQUOTERS LTD",               "icici": "MAYUNI", "nse": "MAYURUNIQ",   "qty": 71},
     {"name": "UNO Minda Limited",                  "icici": "MININD", "nse": "UNOMINDA",    "qty": 33},
     {"name": "MOONGIPA CAPITAL FINANCE LTD",       "icici": "MOOCAP", "nse": "MONGIPA",     "qty": 50},
-    {"name": "NATIONAL STOCK EXCHANGE OF INDIA",  "icici": "NATSTO", "nse": "544937", "qty": 8},
+    {"name": "NATIONAL STOCK EXCHANGE OF INDIA",  "icici": "NATSTO", "nse": "544937", "qty": 8, "fallback": 2309.70},
     {"name": "NETWORK 18 MEDIA & INVESTMENTS",     "icici": "NETW18", "nse": "NETWORK18",   "qty": 116},
     {"name": "NHPC LIMITED",                       "icici": "NHPC",   "nse": "NHPC",        "qty": 101},
     {"name": "NIRAJ CEMENT STRUCTURALS LIMITED",   "icici": "NICEME", "nse": "NIRAJ",       "qty": 50},
