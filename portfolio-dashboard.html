@@ -276,7 +276,7 @@
   </header>
 
   <nav class="tabs" id="tabs">
-    <div class="tab active" data-tab="stocks">📈 Stocks <span class="count">113</span></div>
+    <div class="tab active" data-tab="stocks">📈 Stocks <span class="count">116</span></div>
     <div class="tab" data-tab="mfs">📊 Mutual Funds <span class="count">3</span></div>
     <div class="tab" data-tab="robinhood">🇺🇸 Robinhood <span class="count">29</span></div>
     <div class="tab" data-tab="agentic">🤖 Agentic <span class="count">6</span></div>
@@ -350,7 +350,7 @@
   </div>
 
   <div class="status" id="status">
-    Loaded <b>113 holdings</b> from your ICICI Direct demat. Click <b>Fetch Live Prices</b> to pull live quotes from Yahoo Finance — the dashboard tries NSE first, then BSE as fallback. Microcap and suspended scrips may show as failed; you can still see the rest.
+    Loaded <b>116 holdings</b> from your ICICI Direct demat. Click <b>Fetch Live Prices</b> to pull live quotes from Yahoo Finance — the dashboard tries NSE first, then BSE as fallback. Microcap and suspended scrips may show as failed; you can still see the rest.
   </div>
 
   </div><!-- /tab-panel stocks -->
@@ -367,7 +367,7 @@
     <div class="kpi">
       <div class="label">Current Value</div>
       <div class="value" id="mfKpiCurrent">—</div>
-      <div class="delta" id="mfKpiNavDate">NAV as on 30-Apr-2026</div>
+      <div class="delta" id="mfKpiNavDate">NAV as on 30-Nov-2026</div>
     </div>
     <div class="kpi">
       <div class="label">Unrealized P&L</div>
@@ -383,7 +383,7 @@
 
   <section class="controls">
     <div style="flex:1; color:var(--muted); font-size:12px;" id="mfSub">
-      NAV as on 30-Apr-2026 (static) &middot; click Fetch Latest NAVs to refresh from AMFI
+      NAV as on 30-Nov-2026 (static) &middot; click Fetch Latest NAVs to refresh from AMFI
     </div>
     <button class="btn" id="mfRefreshBtn" type="button">⟳ Fetch Latest NAVs</button>
   </section>
@@ -704,7 +704,7 @@
 </div>
 
 <script>
-  // ---- Portfolio: 113 holdings from ICICI Direct demat ----
+  // ---- Portfolio: 116 holdings from ICICI Direct demat ----
   // Each row maps the ICICI internal code to its NSE ticker (best-effort).
   // The fetcher tries .NS first, then .BO (BSE) as fallback.
   const PORTFOLIO = [
@@ -713,12 +713,12 @@
     { name: "INSPIRISYS SOLUTIONS LIMITED",      icici: "AFL",    nse: "INSPIRISYS",  qty: 100 },
     { name: "AGS TRANSACT TECHNOLOGIES LTD",     icici: "AGSTRA", nse: "AGSTRA",      qty: 85 },
     { name: "AJANTA SOYA LIMITED",               icici: "AJASOY", nse: "AJANTSOY",    qty: 2 },
-    { name: "AMBUJA CEMENTS LTD",                icici: "AMBCE",  nse: "AMBUJACEM",   qty: 197 },
+    { name: "AMBUJA CEMENTS LTD",                icici: "AMBCE",  nse: "AMBUJACEM",   qty: 248 },
     { name: "ANUH PHARMA LTD",                   icici: "ANUPHA", nse: "ANUHPHR",     qty: 100 },
     { name: "ASIAN HOTELS (EAST) LIMITED",       icici: "ASIEAS", nse: "AHLEAST",     qty: 500 },
     { name: "ASI INDUSTRIES LIMITED",            icici: "ASSSTO", nse: "ASIIL",       qty: 50 },
     { name: "AVANTI FEEDS LTD",                  icici: "AVAFEE", nse: "AVANTIFEED",  qty: 100 },
-    { name: "AXIS BANK LIMITED",                 icici: "AXIBAN", nse: "AXISBANK",    qty: 36 },
+    { name: "AXIS BANK LIMITED",                 icici: "AXIBAN", nse: "AXISBANK",    qty: 50 },
     { name: "BANK OF BARODA",                    icici: "BANBAR", nse: "BANKBARODA",  qty: 250 },
     { name: "BANAS FINANCE LIMITED",             icici: "BANFIN", nse: "BANASFN",     qty: 1 },
     { name: "BERYL SECURITIES LTD",              icici: "BERSEC", nse: "BERYLSE",     qty: 50 },
@@ -751,16 +751,16 @@
     { name: "HINDUSTAN CONSTRUCTION CO LTD",     icici: "HINCON", nse: "HCC",         qty: 260 },
     { name: "HINDUSTAN ZINC LTD",                icici: "HINZIN", nse: "HINDZINC",    qty: 30 },
     { name: "ICICI BANK LIMITED",                icici: "ICIBAN", nse: "ICICIBANK",   qty: 27 },
-    { name: "ICICI PRUDENTIAL GOLD ETF",         icici: "ICIGOL", nse: "GOLDIETF",    qty: 42 },
+    { name: "ICICI PRUDENTIAL GOLD ETF",         icici: "ICIGOL", nse: "GOLDIETF",    qty: 102 },
     { name: "IGARASHI MOTORS INDIA LIMITED",     icici: "IGAMOT", nse: "IGARASHI",    qty: 42 },
     { name: "INDIA CEMENTS LTD",                 icici: "INDCEM", nse: "INDIACEM",    qty: 50 },
     { name: "INDIAN RAILWAY FIN CORP LTD",       icici: "INDR",   nse: "IRFC",        qty: 60 },
-    { name: "AVENUESAI LIMITED",                 icici: "INFINC", nse: "CCAVENUE",    qty: 400 },
-    { name: "JAIPRAKASH ASSOCIATES LIMITED",     icici: "JAIASS", nse: "JPASSOCIAT",  qty: 157 },
+    { name: "AVENUESAI LIMITED",                 icici: "INFINC", nse: "CCAVENUE",    qty: 40 },
     { name: "JAIN IRRIGATION SYSTEMS LTD",       icici: "JAIIRR", nse: "JISLJALEQS",  qty: 101 },
     { name: "JAYASWAL NECO INDUSTRIES LTD",      icici: "JAYNE",  nse: "JAYNECOIND",  qty: 1 },
     { name: "JIO FINANCIAL SERVICES LIMITED",    icici: "JIOFIN", nse: "JIOFIN",      qty: 65 },
-    { name: "JK TYRE AND INDUSTRIES LIMITED",    icici: "JKTYRE", nse: "JKTYRE",      qty: 620 },
+    { name: "JIO PLATFORMS LTD",                 icici: "JIOPLA", nse: "JPL",         qty: 12 },
+    { name: "JK TYRE AND INDUSTRIES LIMITED",    icici: "JKTYRE", nse: "JKTYRE",      qty: 760 },
     { name: "JUNIPER HOTELS LTD",                icici: "JUNHOT", nse: "JUNIPER",     qty: 40 },
     { name: "KANSAI NEROLAC PAINTS",             icici: "KANNER", nse: "KANSAINER",   qty: 100 },
     { name: "KARNATAKA BANK LTD",                icici: "KARBAN", nse: "KTKBANK",     qty: 270 },
@@ -770,16 +770,18 @@
     { name: "KOTHARI PETROCHEMICALS LIMITED",    icici: "KOTPET", nse: "KOTHARIPET",  qty: 250 },
     { name: "BIRLASOFT LIMITED",                 icici: "KPITEC", nse: "BSOFT",       qty: 50 },
     { name: "LANCOR HOLDINGS LIMITED",           icici: "LANHOL", nse: "LANCORHOL",   qty: 50 },
-    { name: "LARSEN AND TOUBRO LIMITED",         icici: "LARTOU", nse: "LT",          qty: 18 },
+    { name: "LARSEN AND TOUBRO LIMITED",         icici: "LARTOU", nse: "LT",          qty: 25 },
     { name: "LE TRAVENUES TECHNOLOGY LTD",       icici: "LETRA",  nse: "IXIGO",       qty: 50 },
     { name: "LKP SECURITIES LIMITED",            icici: "LKPSEC", nse: "LKPSEC",      qty: 500 },
     { name: "MANGALAM GLOBAL ENTERPRISE LTD",    icici: "MANGLO", nse: "MGEL",        qty: 2000 },
     { name: "MAYUR UNIQUOTERS LTD",              icici: "MAYUNI", nse: "MAYURUNIQ",   qty: 71 },
-    { name: "UNO Minda Limited",                 icici: "MININD", nse: "UNOMINDA",    qty: 12 },
+    { name: "UNO Minda Limited",                 icici: "MININD", nse: "UNOMINDA",    qty: 33 },
     { name: "MOONGIPA CAPITAL FINANCE LTD",      icici: "MOOCAP", nse: "MONGIPA",     qty: 50 },
+    { name: "NATIONAL STOCK EXCHANGE OF INDIA",  icici: "NATSTO", nse: "544937",      qty: 8 },
     { name: "NETWORK 18 MEDIA & INVESTMENTS",    icici: "NETW18", nse: "NETWORK18",   qty: 116 },
     { name: "NHPC LIMITED",                      icici: "NHPC",   nse: "NHPC",        qty: 101 },
     { name: "NIRAJ CEMENT STRUCTURALS LIMITED",  icici: "NICEME", nse: "NIRAJ",       qty: 50 },
+    { name: "ODIGMA CONSULTANCY SOLUTIONS LTD",  icici: "ODICON", nse: "ODIGMA",      qty: 4 },
     { name: "ODYSSEY TECHNOLOGIES LTD",          icici: "ODYTEC", nse: "ODYSSEY",     qty: 100 },
     { name: "OLA ELECTRIC MOBILITY LIMITED",     icici: "OLAELE", nse: "OLAELEC",     qty: 50 },
     { name: "ONE 97 COMMUNICATIONS PAYTM",       icici: "ONE97",  nse: "PAYTM",       qty: 6 },
@@ -787,14 +789,15 @@
     { name: "PANACEA BIOTEC LTD",                icici: "PANBIO", nse: "PANACEABIO",  qty: 1268 },
     { name: "PETRONET LNG LIMITED",              icici: "PETLNG", nse: "PETRONET",    qty: 50 },
     { name: "FAMILY CARE HOSPITALS LIMITED",     icici: "PHAOFF", nse: "FAMILYCARE",  qty: 1 },
-    { name: "PCBL CHEMICAL LIMITED",             icici: "PHICAR", nse: "PCBL",        qty: 421 },
+    { name: "PCBL CHEMICAL LIMITED",             icici: "PHICAR", nse: "PCBL",        qty: 512 },
     { name: "PTC INDIA LIMITED",                 icici: "POWTRA", nse: "PTC",         qty: 200 },
-    { name: "PRICOL LIMITED",                    icici: "PRILI",  nse: "PRICOLLTD",   qty: 125 },
+    { name: "PRABHA ENERGY LIMITED",             icici: "PRAENE", nse: "PRABHA",      qty: 137 },
+    { name: "PRICOL LIMITED",                    icici: "PRILI",  nse: "PRICOLLTD",   qty: 300 },
     { name: "PTC INDIA FINANCIAL SERVICES LTD",  icici: "PTCIND", nse: "PFS",         qty: 100 },
-    { name: "RAMKRISHNA FORGINGS LIMITED",       icici: "RAMFOR", nse: "RKFORGE",     qty: 102 },
+    { name: "RAMKRISHNA FORGINGS LIMITED",       icici: "RAMFOR", nse: "RKFORGE",     qty: 144 },
     { name: "RATTANINDIA ENTERPRISES LTD",       icici: "RATINF", nse: "RTNINDIA",    qty: 51 },
     { name: "RAVINDER HEIGHTS LIMITED",          icici: "RAVHEI", nse: "RVHL",        qty: 1268 },
-    { name: "RELIANCE INDUSTRIES",               icici: "RELIND", nse: "RELIANCE",    qty: 51 },
+    { name: "RELIANCE INDUSTRIES",               icici: "RELIND", nse: "RELIANCE",    qty: 58 },
     { name: "SARVESHWAR FOODS LTD",              icici: "SARFOO", nse: "SARVESHWAR",  qty: 800 },
     { name: "SBI CARDS AND PAYMENT SERV LTD",    icici: "SBICAR", nse: "SBICARD",     qty: 24 },
     { name: "SHALIMAR PRODUCTIONS LTD",          icici: "SHAAGR", nse: "SHALPRO",     qty: 2000 },
@@ -804,8 +807,8 @@
     { name: "STATE BANK OF INDIA",               icici: "STABAN", nse: "SBIN",        qty: 50 },
     { name: "TANEJA AEROSPACE & AVIATION LTD",   icici: "TANAER", nse: "TANAA",       qty: 50 },
     { name: "TATA POWER CO LTD",                 icici: "TATPOW", nse: "TATAPOWER",   qty: 225 },
-    { name: "TATA STEEL LIMITED",                icici: "TATSTE", nse: "TATASTEEL",   qty: 286 },
-    { name: "TATA CONSULTANCY SERVICES LTD",     icici: "TCS",    nse: "TCS",         qty: 30 },
+    { name: "TATA STEEL LIMITED",                icici: "TATSTE", nse: "TATASTEEL",   qty: 300 },
+    { name: "TATA CONSULTANCY SERVICES LTD",     icici: "TCS",    nse: "TCS",         qty: 37 },
     { name: "TEXMACO RAIL & ENGINEERING LIMITED",icici: "TEXRAI", nse: "TEXRAIL",     qty: 50 },
     { name: "TRIVENI GLASS LIMITED",             icici: "TRIGLA", nse: "TRIVENIGQ",   qty: 2000 },
     { name: "TRIDENT LTD",                       icici: "TRILTD", nse: "TRIDENT",     qty: 1 },
@@ -829,27 +832,27 @@
   const MUTUAL_FUNDS = [
     {
       name: "ICICI Prudential Large Cap Fund (Bluechip) - Growth",
-      schemeCode: "100355",
-      invested: 64996.61,
-      initialCurrent: 65634.94,
-      initialNav: 106.6600,
-      navDate: "30-Apr-2026"
+      schemeCode: "108466",
+      invested: 82495.77,
+      initialCurrent: 90090.54,
+      initialNav: 115.7500,
+      navDate: "30-Nov-2026"
     },
     {
       name: "Nippon India Large Cap Fund - Growth Plan - Growth",
-      schemeCode: "118269",
-      invested: 135693.28,
-      initialCurrent: 129590.54,
-      initialNav: 88.6707,
-      navDate: "30-Apr-2026"
+      schemeCode: "106235",
+      invested: 171391.5,
+      initialCurrent: 179995.2,
+      initialNav: 96.4726,
+      navDate: "30-Nov-2026"
     },
     {
       name: "ICICI Prudential Smallcap Fund - Growth",
       schemeCode: "106823",
       invested: 199989.85,
-      initialCurrent: 270582.88,
-      initialNav: 84.7300,
-      navDate: "30-Apr-2026"
+      initialCurrent: 286486.37,
+      initialNav: 89.7100,
+      navDate: "30-Nov-2026"
     }
   ];
 
@@ -1296,7 +1299,7 @@
 
   async function fetchMfNav(schemeCode) {
     const url = `https://api.mfapi.in/mf/${schemeCode}`;
-    const tryUrls = [url, `https://corsproxy.io/?` + encodeURIComponent(url)];
+    const tryUrls = [url, url + "/latest", `https://corsproxy.io/?` + encodeURIComponent(url)];
     for (const u of tryUrls) {
       try {
         const r = await fetch(u);

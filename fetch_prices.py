@@ -23,12 +23,12 @@ PORTFOLIO = [
     {"name": "INSPIRISYS SOLUTIONS LIMITED",       "icici": "AFL",    "nse": "INSPIRISYS",  "qty": 100},
     {"name": "AGS TRANSACT TECHNOLOGIES LTD",      "icici": "AGSTRA", "nse": "AGSTRA",      "qty": 85},
     {"name": "AJANTA SOYA LIMITED",                "icici": "AJASOY", "nse": "AJANTSOY",    "qty": 2},
-    {"name": "AMBUJA CEMENTS LTD",                 "icici": "AMBCE",  "nse": "AMBUJACEM",   "qty": 197},
+    {"name": "AMBUJA CEMENTS LTD",                 "icici": "AMBCE",  "nse": "AMBUJACEM",   "qty": 248},
     {"name": "ANUH PHARMA LTD",                    "icici": "ANUPHA", "nse": "ANUHPHR",     "qty": 100},
     {"name": "ASIAN HOTELS (EAST) LIMITED",        "icici": "ASIEAS", "nse": "AHLEAST",     "qty": 500},
     {"name": "ASI INDUSTRIES LIMITED",             "icici": "ASSSTO", "nse": "ASIIL",       "qty": 50},
     {"name": "AVANTI FEEDS LTD",                   "icici": "AVAFEE", "nse": "AVANTIFEED",  "qty": 100},
-    {"name": "AXIS BANK LIMITED",                  "icici": "AXIBAN", "nse": "AXISBANK",    "qty": 36},
+    {"name": "AXIS BANK LIMITED",                  "icici": "AXIBAN", "nse": "AXISBANK",    "qty": 50},
     {"name": "BANK OF BARODA",                     "icici": "BANBAR", "nse": "BANKBARODA",  "qty": 250},
     {"name": "BANAS FINANCE LIMITED",              "icici": "BANFIN", "nse": "BANASFN",     "qty": 1},
     {"name": "BERYL SECURITIES LTD",               "icici": "BERSEC", "nse": "BERYLSE",     "qty": 50},
@@ -37,7 +37,7 @@ PORTFOLIO = [
     {"name": "BODAL CHEMICALS LTD",                "icici": "BODCHE", "nse": "BODALCHEM",   "qty": 20},
     {"name": "CALIFORNIA SOFTWARE CO LTD",         "icici": "CALSOF", "nse": "CALSOFT",     "qty": 1000},
     {"name": "COX AND KINGS FINANCIAL SER LTD",    "icici": "CNKFIN", "nse": "CKFSL",       "qty": 33},
-    {"name": "COX AND KINGS LIMITED",              "icici": "CNKLIM", "nse": "COXKINGS",    "qty": 100},
+    {"name": "COX AND KINGS LIMITED",              "icici": "CNKLIM", "nse": "COXKINGS",    "qty": 100, "fallback": 1.75},
     {"name": "CPSE ETF",                           "icici": "CPSETF", "nse": "CPSEETF",     "qty": 2500},
     {"name": "DAVANGERE SUGAR COMPANY LTD",        "icici": "DAVSUG", "nse": "DAVANGERE",   "qty": 500},
     {"name": "DELHIVERY LIMITED",                  "icici": "DELLIM", "nse": "DELHIVERY",   "qty": 10},
@@ -61,16 +61,16 @@ PORTFOLIO = [
     {"name": "HINDUSTAN CONSTRUCTION CO LTD",      "icici": "HINCON", "nse": "HCC",         "qty": 260},
     {"name": "HINDUSTAN ZINC LTD",                 "icici": "HINZIN", "nse": "HINDZINC",    "qty": 30},
     {"name": "ICICI BANK LIMITED",                 "icici": "ICIBAN", "nse": "ICICIBANK",   "qty": 27},
-    {"name": "ICICI PRUDENTIAL GOLD ETF",          "icici": "ICIGOL", "nse": "GOLDIETF",    "qty": 42},
+    {"name": "ICICI PRUDENTIAL GOLD ETF",          "icici": "ICIGOL", "nse": "GOLDIETF",    "qty": 102},
     {"name": "IGARASHI MOTORS INDIA LIMITED",      "icici": "IGAMOT", "nse": "IGARASHI",    "qty": 42},
     {"name": "INDIA CEMENTS LTD",                  "icici": "INDCEM", "nse": "INDIACEM",    "qty": 50},
     {"name": "INDIAN RAILWAY FIN CORP LTD",        "icici": "INDR",   "nse": "IRFC",        "qty": 60},
-    {"name": "AVENUESAI LIMITED",                  "icici": "INFINC", "nse": "CCAVENUE",    "qty": 400},
-    {"name": "JAIPRAKASH ASSOCIATES LIMITED",      "icici": "JAIASS", "nse": "JPASSOCIAT",  "qty": 157},
+    {"name": "AVENUESAI LIMITED",                  "icici": "INFINC", "nse": "CCAVENUE",    "qty": 40},
     {"name": "JAIN IRRIGATION SYSTEMS LTD",        "icici": "JAIIRR", "nse": "JISLJALEQS",  "qty": 101},
     {"name": "JAYASWAL NECO INDUSTRIES LTD",       "icici": "JAYNE",  "nse": "JAYNECOIND",  "qty": 1},
     {"name": "JIO FINANCIAL SERVICES LIMITED",     "icici": "JIOFIN", "nse": "JIOFIN",      "qty": 65},
-    {"name": "JK TYRE AND INDUSTRIES LIMITED",     "icici": "JKTYRE", "nse": "JKTYRE",      "qty": 620},
+    {"name": "JIO PLATFORMS LTD",                 "icici": "JIOPLA", "nse": "JPL",    "qty": 12},
+    {"name": "JK TYRE AND INDUSTRIES LIMITED",     "icici": "JKTYRE", "nse": "JKTYRE",      "qty": 760},
     {"name": "JUNIPER HOTELS LTD",                 "icici": "JUNHOT", "nse": "JUNIPER",     "qty": 40},
     {"name": "KANSAI NEROLAC PAINTS",              "icici": "KANNER", "nse": "KANSAINER",   "qty": 100},
     {"name": "KARNATAKA BANK LTD",                 "icici": "KARBAN", "nse": "KTKBANK",     "qty": 270},
@@ -80,16 +80,18 @@ PORTFOLIO = [
     {"name": "KOTHARI PETROCHEMICALS LIMITED",     "icici": "KOTPET", "nse": "KOTHARIPET",  "qty": 250},
     {"name": "BIRLASOFT LIMITED",                  "icici": "KPITEC", "nse": "BSOFT",       "qty": 50},
     {"name": "LANCOR HOLDINGS LIMITED",            "icici": "LANHOL", "nse": "LANCORHOL",   "qty": 50},
-    {"name": "LARSEN AND TOUBRO LIMITED",          "icici": "LARTOU", "nse": "LT",          "qty": 18},
+    {"name": "LARSEN AND TOUBRO LIMITED",          "icici": "LARTOU", "nse": "LT",          "qty": 25},
     {"name": "LE TRAVENUES TECHNOLOGY LTD",        "icici": "LETRA",  "nse": "IXIGO",       "qty": 50},
     {"name": "LKP SECURITIES LIMITED",             "icici": "LKPSEC", "nse": "LKPSEC",      "qty": 500},
     {"name": "MANGALAM GLOBAL ENTERPRISE LTD",     "icici": "MANGLO", "nse": "MGEL",        "qty": 2000},
     {"name": "MAYUR UNIQUOTERS LTD",               "icici": "MAYUNI", "nse": "MAYURUNIQ",   "qty": 71},
-    {"name": "UNO Minda Limited",                  "icici": "MININD", "nse": "UNOMINDA",    "qty": 12},
+    {"name": "UNO Minda Limited",                  "icici": "MININD", "nse": "UNOMINDA",    "qty": 33},
     {"name": "MOONGIPA CAPITAL FINANCE LTD",       "icici": "MOOCAP", "nse": "MONGIPA",     "qty": 50},
+    {"name": "NATIONAL STOCK EXCHANGE OF INDIA",  "icici": "NATSTO", "nse": "544937", "qty": 8},
     {"name": "NETWORK 18 MEDIA & INVESTMENTS",     "icici": "NETW18", "nse": "NETWORK18",   "qty": 116},
     {"name": "NHPC LIMITED",                       "icici": "NHPC",   "nse": "NHPC",        "qty": 101},
     {"name": "NIRAJ CEMENT STRUCTURALS LIMITED",   "icici": "NICEME", "nse": "NIRAJ",       "qty": 50},
+    {"name": "ODIGMA CONSULTANCY SOLUTIONS LTD",  "icici": "ODICON", "nse": "ODIGMA", "qty": 4},
     {"name": "ODYSSEY TECHNOLOGIES LTD",           "icici": "ODYTEC", "nse": "ODYSSEY",     "qty": 100},
     {"name": "OLA ELECTRIC MOBILITY LIMITED",      "icici": "OLAELE", "nse": "OLAELEC",     "qty": 50},
     {"name": "ONE 97 COMMUNICATIONS PAYTM",        "icici": "ONE97",  "nse": "PAYTM",       "qty": 6},
@@ -97,14 +99,15 @@ PORTFOLIO = [
     {"name": "PANACEA BIOTEC LTD",                 "icici": "PANBIO", "nse": "PANACEABIO",  "qty": 1268},
     {"name": "PETRONET LNG LIMITED",               "icici": "PETLNG", "nse": "PETRONET",    "qty": 50},
     {"name": "FAMILY CARE HOSPITALS LIMITED",      "icici": "PHAOFF", "nse": "FAMILYCARE",  "qty": 1},
-    {"name": "PCBL CHEMICAL LIMITED",              "icici": "PHICAR", "nse": "PCBL",        "qty": 421},
+    {"name": "PCBL CHEMICAL LIMITED",              "icici": "PHICAR", "nse": "PCBL",        "qty": 512},
     {"name": "PTC INDIA LIMITED",                  "icici": "POWTRA", "nse": "PTC",         "qty": 200},
-    {"name": "PRICOL LIMITED",                     "icici": "PRILI",  "nse": "PRICOLLTD",   "qty": 125},
+    {"name": "PRABHA ENERGY LIMITED",             "icici": "PRAENE", "nse": "PRABHA", "qty": 137},
+    {"name": "PRICOL LIMITED",                     "icici": "PRILI",  "nse": "PRICOLLTD",   "qty": 300},
     {"name": "PTC INDIA FINANCIAL SERVICES LTD",   "icici": "PTCIND", "nse": "PFS",         "qty": 100},
-    {"name": "RAMKRISHNA FORGINGS LIMITED",        "icici": "RAMFOR", "nse": "RKFORGE",     "qty": 102},
+    {"name": "RAMKRISHNA FORGINGS LIMITED",        "icici": "RAMFOR", "nse": "RKFORGE",     "qty": 144},
     {"name": "RATTANINDIA ENTERPRISES LTD",        "icici": "RATINF", "nse": "RTNINDIA",    "qty": 51},
     {"name": "RAVINDER HEIGHTS LIMITED",           "icici": "RAVHEI", "nse": "RVHL",        "qty": 1268},
-    {"name": "RELIANCE INDUSTRIES",                "icici": "RELIND", "nse": "RELIANCE",    "qty": 51},
+    {"name": "RELIANCE INDUSTRIES",                "icici": "RELIND", "nse": "RELIANCE",    "qty": 58},
     {"name": "SARVESHWAR FOODS LTD",               "icici": "SARFOO", "nse": "SARVESHWAR",  "qty": 800},
     {"name": "SBI CARDS AND PAYMENT SERV LTD",     "icici": "SBICAR", "nse": "SBICARD",     "qty": 24},
     {"name": "SHALIMAR PRODUCTIONS LTD",           "icici": "SHAAGR", "nse": "SHALPRO",     "qty": 2000},
@@ -114,12 +117,12 @@ PORTFOLIO = [
     {"name": "STATE BANK OF INDIA",                "icici": "STABAN", "nse": "SBIN",        "qty": 50},
     {"name": "TANEJA AEROSPACE & AVIATION LTD",    "icici": "TANAER", "nse": "TANAA",       "qty": 50},
     {"name": "TATA POWER CO LTD",                  "icici": "TATPOW", "nse": "TATAPOWER",   "qty": 225},
-    {"name": "TATA STEEL LIMITED",                 "icici": "TATSTE", "nse": "TATASTEEL",   "qty": 286},
-    {"name": "TATA CONSULTANCY SERVICES LTD",      "icici": "TCS",    "nse": "TCS",         "qty": 30},
+    {"name": "TATA STEEL LIMITED",                 "icici": "TATSTE", "nse": "TATASTEEL",   "qty": 300},
+    {"name": "TATA CONSULTANCY SERVICES LTD",      "icici": "TCS",    "nse": "TCS",         "qty": 37},
     {"name": "TEXMACO RAIL & ENGINEERING LIMITED", "icici": "TEXRAI", "nse": "TEXRAIL",     "qty": 50},
     {"name": "TRIVENI GLASS LIMITED",              "icici": "TRIGLA", "nse": "TRIVENIGQ",   "qty": 2000},
     {"name": "TRIDENT LTD",                        "icici": "TRILTD", "nse": "TRIDENT",     "qty": 1},
-    {"name": "TWINSTAR INDUSTRIES LIMITED",        "icici": "TWISOF", "nse": "TWINSTAR",    "qty": 10000},
+    {"name": "TWINSTAR INDUSTRIES LIMITED",        "icici": "TWISOF", "nse": "TWINSTAR",    "qty": 10000, "fallback": 1.33},
     {"name": "UNION BANK OF INDIA",                "icici": "UNIBAN", "nse": "UNIONBANK",   "qty": 50},
     {"name": "UNITED SPIRITS LIMITED",             "icici": "UNISPI", "nse": "UNITDSPR",    "qty": 100},
     {"name": "VA TECH WABAG LIMITED",              "icici": "VATWAB", "nse": "WABAG",       "qty": 100},
@@ -140,21 +143,21 @@ PORTFOLIO = [
 MUTUAL_FUNDS = [
     {
         "name":       "ICICI Prudential Bluechip Fund - Growth",
-        "schemeCode": "100355",
-        "units":      615.39,   # 65634.94 / 106.66
-        "fallbackNav": 106.66,
+        "schemeCode": "108466",
+        "units":      778.32,   # 90090.54 / 115.75 (ICICI Direct, 30-Nov-2026)
+        "fallbackNav": 115.75,
     },
     {
         "name":       "Nippon India Large Cap Fund - Growth",
-        "schemeCode": "118269",
-        "units":      1461.38,  # 129590.54 / 88.6707
-        "fallbackNav": 88.6707,
+        "schemeCode": "106235",
+        "units":      1865.77,  # 179995.20 / 96.4726 (ICICI Direct, 30-Nov-2026)
+        "fallbackNav": 96.4726,
     },
     {
         "name":       "ICICI Prudential Smallcap Fund - Growth",
         "schemeCode": "106823",
-        "units":      3193.72,
-        "fallbackNav": 84.73,
+        "units":      3193.47,   # 286486.37 / 89.71 (ICICI Direct, 30-Nov-2026)
+        "fallbackNav": 89.71,
     },
 ]
 
@@ -206,14 +209,16 @@ def fetch_price(ticker_symbol):
 # ---------------------------------------------------------------------------
 def fetch_nav(scheme_code):
     """Returns latest NAV float for a given AMFI scheme code, or None."""
-    try:
-        url = f"https://api.mfapi.in/mf/{scheme_code}"
-        with urllib.request.urlopen(url, timeout=10) as resp:
-            data = json.loads(resp.read())
-        nav_str = data["data"][0]["nav"]   # most recent NAV is index 0
-        return round(float(nav_str), 4)
-    except Exception:
-        return None
+    base = f"https://api.mfapi.in/mf/{scheme_code}"
+    for url in (base, base + "/latest", base):   # full feed, then light /latest, then one retry
+        try:
+            with urllib.request.urlopen(url, timeout=20) as resp:
+                data = json.loads(resp.read())
+            nav_str = data["data"][0]["nav"]   # most recent NAV is index 0
+            return round(float(nav_str), 4)
+        except Exception:
+            time.sleep(2)
+    return None
 
 
 # ---------------------------------------------------------------------------
@@ -301,6 +306,10 @@ def main():
             result = fetch_price(sym)
             if result:
                 break
+
+        if not result and stock.get("fallback"):
+            # Suspended / untraded scrip: use last price shown by ICICI Direct
+            result = {"price": stock["fallback"], "prevClose": stock["fallback"], "exchange": "LAST"}
 
         if result:
             snap[icici] = {
