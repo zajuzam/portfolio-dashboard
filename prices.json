@@ -1,934 +1,934 @@
 {
   "snap": {
     "AAATEC": {
-      "price": 83.54,
-      "prevClose": 84.0,
+      "price": 81.75,
+      "prevClose": 83.54,
       "exchange": "NSE",
-      "lastTradeTime": 1798572953,
+      "lastTradeTime": 1798672879,
       "marketState": "CLOSED",
-      "savedAt": 1798572953958
+      "savedAt": 1798672879824
     },
     "ADDPRO": {
-      "price": 5.12,
-      "prevClose": 5.25,
+      "price": 4.79,
+      "prevClose": 5.12,
       "exchange": "BSE",
-      "lastTradeTime": 1798572954,
+      "lastTradeTime": 1798672880,
       "marketState": "CLOSED",
-      "savedAt": 1798572954773
+      "savedAt": 1798672880706
     },
     "AFL": {
-      "price": 81.31,
-      "prevClose": 80.96,
+      "price": 78.02,
+      "prevClose": 81.31,
       "exchange": "NSE",
-      "lastTradeTime": 1798572954,
+      "lastTradeTime": 1798672880,
       "marketState": "CLOSED",
-      "savedAt": 1798572954962
+      "savedAt": 1798672880908
     },
     "AGSTRA": {
-      "price": 1.92,
+      "price": 1.88,
       "prevClose": 1.92,
       "exchange": "NSE",
-      "lastTradeTime": 1798572955,
+      "lastTradeTime": 1798672881,
       "marketState": "CLOSED",
-      "savedAt": 1798572955147
+      "savedAt": 1798672881159
     },
     "AJASOY": {
-      "price": 19.69,
-      "prevClose": 19.02,
+      "price": 19.85,
+      "prevClose": 19.79,
       "exchange": "BSE",
-      "lastTradeTime": 1798572955,
+      "lastTradeTime": 1798672881,
       "marketState": "CLOSED",
-      "savedAt": 1798572955970
+      "savedAt": 1798672881889
     },
     "AMBCE": {
-      "price": 327.1,
-      "prevClose": 330.5,
+      "price": 320.7,
+      "prevClose": 328.5,
       "exchange": "NSE",
-      "lastTradeTime": 1798572956,
+      "lastTradeTime": 1798672882,
       "marketState": "CLOSED",
-      "savedAt": 1798572956200
+      "savedAt": 1798672882208
     },
     "ANUPHA": {
-      "price": 77.01,
-      "prevClose": 77.19,
+      "price": 76.25,
+      "prevClose": 77.01,
       "exchange": "NSE",
-      "lastTradeTime": 1798572956,
+      "lastTradeTime": 1798672882,
       "marketState": "CLOSED",
-      "savedAt": 1798572956443
+      "savedAt": 1798672882399
     },
     "ASIEAS": {
-      "price": 132.12,
-      "prevClose": 132.4,
+      "price": 131.0,
+      "prevClose": 132.12,
       "exchange": "NSE",
-      "lastTradeTime": 1798572956,
+      "lastTradeTime": 1798672882,
       "marketState": "CLOSED",
-      "savedAt": 1798572956662
+      "savedAt": 1798672882650
     },
     "ASSSTO": {
-      "price": 19.4,
-      "prevClose": 19.8,
+      "price": 19.07,
+      "prevClose": 19.4,
       "exchange": "BSE",
-      "lastTradeTime": 1798572957,
+      "lastTradeTime": 1798672883,
       "marketState": "CLOSED",
-      "savedAt": 1798572957339
+      "savedAt": 1798672883366
     },
     "AVAFEE": {
-      "price": 754.95,
-      "prevClose": 770.0,
+      "price": 720.45,
+      "prevClose": 752.8,
       "exchange": "NSE",
-      "lastTradeTime": 1798572957,
+      "lastTradeTime": 1798672883,
       "marketState": "CLOSED",
-      "savedAt": 1798572957545
+      "savedAt": 1798672883589
     },
     "AXIBAN": {
-      "price": 1394.9,
-      "prevClose": 1395.4,
+      "price": 1395.5,
+      "prevClose": 1397.5,
       "exchange": "NSE",
-      "lastTradeTime": 1798572958,
+      "lastTradeTime": 1798672884,
       "marketState": "CLOSED",
-      "savedAt": 1798572958774
+      "savedAt": 1798672884812
     },
     "BANBAR": {
-      "price": 290.5,
-      "prevClose": 293.3,
+      "price": 293.85,
+      "prevClose": 289.5,
       "exchange": "NSE",
-      "lastTradeTime": 1798572959,
+      "lastTradeTime": 1798672885,
       "marketState": "CLOSED",
-      "savedAt": 1798572959052
+      "savedAt": 1798672885066
     },
     "BANFIN": {
-      "price": 6.72,
-      "prevClose": 6.49,
+      "price": 6.69,
+      "prevClose": 6.72,
       "exchange": "BSE",
-      "lastTradeTime": 1798572959,
+      "lastTradeTime": 1798672885,
       "marketState": "CLOSED",
-      "savedAt": 1798572959715
+      "savedAt": 1798672885751
     },
     "BERSEC": {
-      "price": 32.3,
-      "prevClose": 32.65,
+      "price": 31.99,
+      "prevClose": 32.3,
       "exchange": "BSE",
-      "lastTradeTime": 1798572960,
+      "lastTradeTime": 1798672886,
       "marketState": "CLOSED",
-      "savedAt": 1798572960398
+      "savedAt": 1798672886620
     },
     "BHAELE": {
-      "price": 400.0,
-      "prevClose": 412.15,
+      "price": 401.2,
+      "prevClose": 400.0,
       "exchange": "NSE",
-      "lastTradeTime": 1798572960,
+      "lastTradeTime": 1798672886,
       "marketState": "CLOSED",
-      "savedAt": 1798572960677
+      "savedAt": 1798672886865
     },
     "BHEL": {
-      "price": 454.0,
-      "prevClose": 450.0,
+      "price": 426.0,
+      "prevClose": 451.8,
       "exchange": "NSE",
-      "lastTradeTime": 1798572960,
+      "lastTradeTime": 1798672887,
       "marketState": "CLOSED",
-      "savedAt": 1798572960897
+      "savedAt": 1798672887097
     },
     "BODCHE": {
-      "price": 133.63,
-      "prevClose": 134.48,
+      "price": 127.47,
+      "prevClose": 133.3,
       "exchange": "NSE",
-      "lastTradeTime": 1798572961,
+      "lastTradeTime": 1798672887,
       "marketState": "CLOSED",
-      "savedAt": 1798572961105
+      "savedAt": 1798672887321
     },
     "CALSOF": {
-      "price": 18.64,
-      "prevClose": 19.21,
+      "price": 17.71,
+      "prevClose": 18.64,
       "exchange": "NSE",
-      "lastTradeTime": 1798572961,
+      "lastTradeTime": 1798672887,
       "marketState": "CLOSED",
-      "savedAt": 1798572961351
+      "savedAt": 1798672887578
     },
     "CNKFIN": {
       "price": 0.34,
       "prevClose": 0.34,
       "exchange": "BSE",
-      "lastTradeTime": 1798572962,
+      "lastTradeTime": 1798672888,
       "marketState": "CLOSED",
-      "savedAt": 1798572962495
+      "savedAt": 1798672888422
     },
     "CNKLIM": {
       "price": 1.75,
       "prevClose": 1.75,
       "exchange": "LAST",
-      "lastTradeTime": 1798572964,
+      "lastTradeTime": 1798672890,
       "marketState": "CLOSED",
-      "savedAt": 1798572964123
+      "savedAt": 1798672890206
     },
     "CPSETF": {
-      "price": 89.75,
-      "prevClose": 90.7,
+      "price": 88.95,
+      "prevClose": 89.75,
       "exchange": "NSE",
-      "lastTradeTime": 1798572965,
+      "lastTradeTime": 1798672891,
       "marketState": "CLOSED",
-      "savedAt": 1798572965327
+      "savedAt": 1798672891394
     },
     "DAVSUG": {
-      "price": 1.66,
-      "prevClose": 1.61,
+      "price": 1.61,
+      "prevClose": 1.66,
       "exchange": "NSE",
-      "lastTradeTime": 1798572965,
+      "lastTradeTime": 1798672891,
       "marketState": "CLOSED",
-      "savedAt": 1798572965560
+      "savedAt": 1798672891586
     },
     "DELLIM": {
-      "price": 459.7,
-      "prevClose": 456.1,
+      "price": 461.65,
+      "prevClose": 458.0,
       "exchange": "NSE",
-      "lastTradeTime": 1798572965,
+      "lastTradeTime": 1798672891,
       "marketState": "CLOSED",
-      "savedAt": 1798572965741
+      "savedAt": 1798672891783
     },
     "DEVIN": {
-      "price": 120.08,
-      "prevClose": 117.87,
+      "price": 118.37,
+      "prevClose": 120.0,
       "exchange": "NSE",
-      "lastTradeTime": 1798572965,
+      "lastTradeTime": 1798672892,
       "marketState": "CLOSED",
-      "savedAt": 1798572965923
+      "savedAt": 1798672892034
     },
     "DIVLAB": {
-      "price": 13253.0,
-      "prevClose": 12947.0,
+      "price": 13290.0,
+      "prevClose": 13220.0,
       "exchange": "NSE",
-      "lastTradeTime": 1798572966,
+      "lastTradeTime": 1798672892,
       "marketState": "CLOSED",
-      "savedAt": 1798572966133
+      "savedAt": 1798672892356
     },
     "DOLINV": {
-      "price": 62.46,
-      "prevClose": 62.92,
+      "price": 61.62,
+      "prevClose": 62.21,
       "exchange": "NSE",
-      "lastTradeTime": 1798572966,
+      "lastTradeTime": 1798672892,
       "marketState": "CLOSED",
-      "savedAt": 1798572966327
+      "savedAt": 1798672892571
     },
     "DPSLIM": {
-      "price": 6.92,
-      "prevClose": 6.78,
+      "price": 6.65,
+      "prevClose": 6.92,
       "exchange": "NSE",
-      "lastTradeTime": 1798572966,
+      "lastTradeTime": 1798672892,
       "marketState": "CLOSED",
-      "savedAt": 1798572966531
+      "savedAt": 1798672892820
     },
     "EASTRI": {
-      "price": 5.69,
-      "prevClose": 5.85,
+      "price": 5.43,
+      "prevClose": 5.72,
       "exchange": "NSE",
-      "lastTradeTime": 1798572966,
+      "lastTradeTime": 1798672893,
       "marketState": "CLOSED",
-      "savedAt": 1798572966718
+      "savedAt": 1798672893001
     },
     "EIHLIM": {
-      "price": 347.7,
-      "prevClose": 346.5,
+      "price": 343.5,
+      "prevClose": 347.7,
       "exchange": "NSE",
-      "lastTradeTime": 1798572966,
+      "lastTradeTime": 1798672893,
       "marketState": "CLOSED",
-      "savedAt": 1798572966972
+      "savedAt": 1798672893235
     },
     "ELECAS": {
-      "price": 53.97,
-      "prevClose": 54.31,
+      "price": 51.7,
+      "prevClose": 53.95,
       "exchange": "NSE",
-      "lastTradeTime": 1798572967,
+      "lastTradeTime": 1798672893,
       "marketState": "CLOSED",
-      "savedAt": 1798572967250
+      "savedAt": 1798672893623
     },
     "EXIIND": {
-      "price": 409.2,
-      "prevClose": 414.25,
+      "price": 395.9,
+      "prevClose": 409.2,
       "exchange": "NSE",
-      "lastTradeTime": 1798572968,
+      "lastTradeTime": 1798672894,
       "marketState": "CLOSED",
-      "savedAt": 1798572968466
+      "savedAt": 1798672894827
     },
     "FCSSOF": {
       "price": 1.16,
-      "prevClose": 1.22,
+      "prevClose": 1.16,
       "exchange": "NSE",
-      "lastTradeTime": 1798572968,
+      "lastTradeTime": 1798672895,
       "marketState": "CLOSED",
-      "savedAt": 1798572968656
+      "savedAt": 1798672895116
     },
     "FILFAS": {
       "price": 0.16,
-      "prevClose": 0.16,
+      "prevClose": 0.17,
       "exchange": "NSE",
-      "lastTradeTime": 1798572968,
+      "lastTradeTime": 1798672895,
       "marketState": "CLOSED",
-      "savedAt": 1798572968842
+      "savedAt": 1798672895297
     },
     "FIRSOU": {
-      "price": 291.65,
-      "prevClose": 294.55,
+      "price": 286.4,
+      "prevClose": 291.65,
       "exchange": "NSE",
-      "lastTradeTime": 1798572969,
+      "lastTradeTime": 1798672895,
       "marketState": "CLOSED",
-      "savedAt": 1798572969041
+      "savedAt": 1798672895491
     },
     "FUTRE": {
       "price": 2.28,
       "prevClose": 2.28,
       "exchange": "NSE",
-      "lastTradeTime": 1798572969,
+      "lastTradeTime": 1798672896,
       "marketState": "CLOSED",
-      "savedAt": 1798572969428
+      "savedAt": 1798672896069
     },
     "GENLAB": {
-      "price": 7.75,
-      "prevClose": 7.83,
+      "price": 7.44,
+      "prevClose": 7.75,
       "exchange": "BSE",
-      "lastTradeTime": 1798572970,
+      "lastTradeTime": 1798672896,
       "marketState": "CLOSED",
-      "savedAt": 1798572970176
+      "savedAt": 1798672896797
     },
     "GMRINF": {
-      "price": 92.59,
-      "prevClose": 92.7,
+      "price": 91.22,
+      "prevClose": 92.63,
       "exchange": "NSE",
-      "lastTradeTime": 1798572970,
+      "lastTradeTime": 1798672897,
       "marketState": "CLOSED",
-      "savedAt": 1798572970383
+      "savedAt": 1798672897023
     },
     "GMRPOW": {
-      "price": 85.9,
-      "prevClose": 86.69,
+      "price": 85.36,
+      "prevClose": 85.9,
       "exchange": "NSE",
-      "lastTradeTime": 1798572970,
+      "lastTradeTime": 1798672897,
       "marketState": "CLOSED",
-      "savedAt": 1798572970573
+      "savedAt": 1798672897231
     },
     "HCLINF": {
-      "price": 9.72,
-      "prevClose": 9.74,
+      "price": 9.57,
+      "prevClose": 9.72,
       "exchange": "NSE",
-      "lastTradeTime": 1798572970,
+      "lastTradeTime": 1798672897,
       "marketState": "CLOSED",
-      "savedAt": 1798572970811
+      "savedAt": 1798672897580
     },
     "HDFBAN": {
-      "price": 850.75,
-      "prevClose": 858.75,
+      "price": 831.8,
+      "prevClose": 849.0,
       "exchange": "NSE",
-      "lastTradeTime": 1798572971,
+      "lastTradeTime": 1798672897,
       "marketState": "CLOSED",
-      "savedAt": 1798572971036
+      "savedAt": 1798672897880
     },
     "HINCON": {
-      "price": 14.27,
-      "prevClose": 14.23,
+      "price": 13.76,
+      "prevClose": 14.22,
       "exchange": "NSE",
-      "lastTradeTime": 1798572972,
+      "lastTradeTime": 1798672899,
       "marketState": "CLOSED",
-      "savedAt": 1798572972310
+      "savedAt": 1798672899154
     },
     "HINZIN": {
-      "price": 522.45,
-      "prevClose": 528.0,
+      "price": 522.0,
+      "prevClose": 523.1,
       "exchange": "NSE",
-      "lastTradeTime": 1798572972,
+      "lastTradeTime": 1798672899,
       "marketState": "CLOSED",
-      "savedAt": 1798572972526
+      "savedAt": 1798672899389
     },
     "ICIBAN": {
-      "price": 1642.1,
-      "prevClose": 1649.5,
+      "price": 1612.0,
+      "prevClose": 1640.6,
       "exchange": "NSE",
-      "lastTradeTime": 1798572972,
+      "lastTradeTime": 1798672899,
       "marketState": "CLOSED",
-      "savedAt": 1798572972738
+      "savedAt": 1798672899739
     },
     "ICIGOL": {
-      "price": 106.52,
-      "prevClose": 106.04,
+      "price": 104.83,
+      "prevClose": 106.4,
       "exchange": "NSE",
-      "lastTradeTime": 1798572972,
+      "lastTradeTime": 1798672899,
       "marketState": "CLOSED",
-      "savedAt": 1798572972918
+      "savedAt": 1798672899969
     },
     "IGAMOT": {
-      "price": 334.7,
-      "prevClose": 329.6,
+      "price": 326.35,
+      "prevClose": 334.7,
       "exchange": "NSE",
-      "lastTradeTime": 1798572973,
+      "lastTradeTime": 1798672900,
       "marketState": "CLOSED",
-      "savedAt": 1798572973149
+      "savedAt": 1798672900270
     },
     "INDCEM": {
-      "price": 244.95,
-      "prevClose": 251.15,
+      "price": 240.05,
+      "prevClose": 244.95,
       "exchange": "NSE",
-      "lastTradeTime": 1798572973,
+      "lastTradeTime": 1798672900,
       "marketState": "CLOSED",
-      "savedAt": 1798572973365
+      "savedAt": 1798672900544
     },
     "INDR": {
-      "price": 75.42,
-      "prevClose": 76.55,
+      "price": 74.6,
+      "prevClose": 75.5,
       "exchange": "NSE",
-      "lastTradeTime": 1798572973,
+      "lastTradeTime": 1798672900,
       "marketState": "CLOSED",
-      "savedAt": 1798572973557
+      "savedAt": 1798672900809
     },
     "INFINC": {
-      "price": 108.09,
-      "prevClose": 109.8,
+      "price": 106.61,
+      "prevClose": 108.09,
       "exchange": "NSE",
-      "lastTradeTime": 1798572973,
+      "lastTradeTime": 1798672901,
       "marketState": "CLOSED",
-      "savedAt": 1798572973790
+      "savedAt": 1798672901017
     },
     "JAIIRR": {
-      "price": 24.3,
-      "prevClose": 23.94,
+      "price": 22.22,
+      "prevClose": 24.35,
       "exchange": "NSE",
-      "lastTradeTime": 1798572973,
+      "lastTradeTime": 1798672901,
       "marketState": "CLOSED",
-      "savedAt": 1798572973987
+      "savedAt": 1798672901256
     },
     "JAYNE": {
-      "price": 89.58,
-      "prevClose": 94.39,
+      "price": 85.11,
+      "prevClose": 89.58,
       "exchange": "NSE",
-      "lastTradeTime": 1798572974,
+      "lastTradeTime": 1798672901,
       "marketState": "CLOSED",
-      "savedAt": 1798572974181
+      "savedAt": 1798672901456
     },
     "JIOFIN": {
-      "price": 201.61,
-      "prevClose": 203.66,
+      "price": 197.36,
+      "prevClose": 201.24,
       "exchange": "NSE",
-      "lastTradeTime": 1798572975,
+      "lastTradeTime": 1798672902,
       "marketState": "CLOSED",
-      "savedAt": 1798572975378
+      "savedAt": 1798672902645
     },
     "JIOPLA": {
-      "price": 1371.9,
-      "prevClose": 1373.1,
+      "price": 1358.1,
+      "prevClose": 1371.7,
       "exchange": "NSE",
-      "lastTradeTime": 1798572975,
+      "lastTradeTime": 1798672902,
       "marketState": "CLOSED",
-      "savedAt": 1798572975563
+      "savedAt": 1798672902842
     },
     "JKTYRE": {
-      "price": 333.75,
-      "prevClose": 336.9,
+      "price": 332.5,
+      "prevClose": 333.75,
       "exchange": "NSE",
-      "lastTradeTime": 1798572975,
+      "lastTradeTime": 1798672903,
       "marketState": "CLOSED",
-      "savedAt": 1798572975816
+      "savedAt": 1798672903074
     },
     "JUNHOT": {
-      "price": 218.98,
-      "prevClose": 213.57,
+      "price": 208.65,
+      "prevClose": 218.98,
       "exchange": "NSE",
-      "lastTradeTime": 1798572976,
+      "lastTradeTime": 1798672903,
       "marketState": "CLOSED",
-      "savedAt": 1798572976006
+      "savedAt": 1798672903289
     },
     "KANNER": {
-      "price": 175.92,
-      "prevClose": 177.32,
+      "price": 169.08,
+      "prevClose": 175.8,
       "exchange": "NSE",
-      "lastTradeTime": 1798572976,
+      "lastTradeTime": 1798672903,
       "marketState": "CLOSED",
-      "savedAt": 1798572976247
+      "savedAt": 1798672903514
     },
     "KARBAN": {
-      "price": 264.05,
-      "prevClose": 269.9,
+      "price": 267.1,
+      "prevClose": 265.5,
       "exchange": "NSE",
-      "lastTradeTime": 1798572976,
+      "lastTradeTime": 1798672903,
       "marketState": "CLOSED",
-      "savedAt": 1798572976529
+      "savedAt": 1798672903783
     },
     "KCPSUG": {
-      "price": 23.31,
-      "prevClose": 23.68,
+      "price": 23.46,
+      "prevClose": 23.31,
       "exchange": "NSE",
-      "lastTradeTime": 1798572976,
+      "lastTradeTime": 1798672904,
       "marketState": "CLOSED",
-      "savedAt": 1798572976780
+      "savedAt": 1798672904025
     },
     "KITGAR": {
-      "price": 162.82,
-      "prevClose": 161.97,
+      "price": 163.8,
+      "prevClose": 163.39,
       "exchange": "NSE",
-      "lastTradeTime": 1798572977,
+      "lastTradeTime": 1798672904,
       "marketState": "CLOSED",
-      "savedAt": 1798572977017
+      "savedAt": 1798672904228
     },
     "KMSUG": {
-      "price": 31.13,
-      "prevClose": 31.86,
+      "price": 30.61,
+      "prevClose": 31.13,
       "exchange": "NSE",
-      "lastTradeTime": 1798572977,
+      "lastTradeTime": 1798672904,
       "marketState": "CLOSED",
-      "savedAt": 1798572977285
+      "savedAt": 1798672904410
     },
     "KOTPET": {
-      "price": 104.06,
-      "prevClose": 107.36,
+      "price": 104.98,
+      "prevClose": 104.06,
       "exchange": "NSE",
-      "lastTradeTime": 1798572977,
+      "lastTradeTime": 1798672904,
       "marketState": "CLOSED",
-      "savedAt": 1798572977509
+      "savedAt": 1798672904651
     },
     "KPITEC": {
-      "price": 262.0,
-      "prevClose": 262.6,
+      "price": 259.75,
+      "prevClose": 262.2,
       "exchange": "NSE",
-      "lastTradeTime": 1798572978,
+      "lastTradeTime": 1798672905,
       "marketState": "CLOSED",
-      "savedAt": 1798572978736
+      "savedAt": 1798672905872
     },
     "LANHOL": {
-      "price": 29.4,
-      "prevClose": 27.22,
+      "price": 27.98,
+      "prevClose": 29.4,
       "exchange": "NSE",
-      "lastTradeTime": 1798572979,
+      "lastTradeTime": 1798672906,
       "marketState": "CLOSED",
-      "savedAt": 1798572979027
+      "savedAt": 1798672906058
     },
     "LARTOU": {
-      "price": 4187.0,
-      "prevClose": 4220.0,
+      "price": 4187.5,
+      "prevClose": 4183.0,
       "exchange": "NSE",
-      "lastTradeTime": 1798572979,
+      "lastTradeTime": 1798672906,
       "marketState": "CLOSED",
-      "savedAt": 1798572979243
+      "savedAt": 1798672906279
     },
     "LETRA": {
-      "price": 151.28,
-      "prevClose": 150.6,
+      "price": 146.72,
+      "prevClose": 151.28,
       "exchange": "NSE",
-      "lastTradeTime": 1798572979,
+      "lastTradeTime": 1798672906,
       "marketState": "CLOSED",
-      "savedAt": 1798572979421
+      "savedAt": 1798672906457
     },
     "LKPSEC": {
-      "price": 13.46,
-      "prevClose": 13.02,
+      "price": 13.29,
+      "prevClose": 13.46,
       "exchange": "NSE",
-      "lastTradeTime": 1798572979,
+      "lastTradeTime": 1798672906,
       "marketState": "CLOSED",
-      "savedAt": 1798572979650
+      "savedAt": 1798672906661
     },
     "MANGLO": {
-      "price": 20.26,
-      "prevClose": 19.73,
+      "price": 20.05,
+      "prevClose": 20.26,
       "exchange": "NSE",
-      "lastTradeTime": 1798572979,
+      "lastTradeTime": 1798672906,
       "marketState": "CLOSED",
-      "savedAt": 1798572979905
+      "savedAt": 1798672906908
     },
     "MAYUNI": {
-      "price": 662.6,
-      "prevClose": 671.25,
+      "price": 660.85,
+      "prevClose": 663.15,
       "exchange": "NSE",
-      "lastTradeTime": 1798572980,
+      "lastTradeTime": 1798672907,
       "marketState": "CLOSED",
-      "savedAt": 1798572980141
+      "savedAt": 1798672907178
     },
     "MININD": {
-      "price": 1410.0,
-      "prevClose": 1390.0,
+      "price": 1396.1,
+      "prevClose": 1410.0,
       "exchange": "NSE",
-      "lastTradeTime": 1798572980,
+      "lastTradeTime": 1798672907,
       "marketState": "CLOSED",
-      "savedAt": 1798572980353
+      "savedAt": 1798672907434
     },
     "MOOCAP": {
-      "price": 18.39,
-      "prevClose": 18.01,
+      "price": 18.48,
+      "prevClose": 18.39,
       "exchange": "BSE",
-      "lastTradeTime": 1798572981,
+      "lastTradeTime": 1798672908,
       "marketState": "CLOSED",
-      "savedAt": 1798572981068
+      "savedAt": 1798672908232
     },
     "NATSTO": {
       "price": 2309.7,
       "prevClose": 2309.7,
       "exchange": "LAST",
-      "lastTradeTime": 1798572982,
+      "lastTradeTime": 1798672909,
       "marketState": "CLOSED",
-      "savedAt": 1798572982546
+      "savedAt": 1798672909865
     },
     "NETW18": {
-      "price": 23.28,
-      "prevClose": 23.55,
+      "price": 22.01,
+      "prevClose": 23.28,
       "exchange": "NSE",
-      "lastTradeTime": 1798572983,
+      "lastTradeTime": 1798672911,
       "marketState": "CLOSED",
-      "savedAt": 1798572983735
+      "savedAt": 1798672911053
     },
     "NHPC": {
-      "price": 76.54,
-      "prevClose": 77.15,
+      "price": 78.53,
+      "prevClose": 76.47,
       "exchange": "NSE",
-      "lastTradeTime": 1798572983,
+      "lastTradeTime": 1798672911,
       "marketState": "CLOSED",
-      "savedAt": 1798572983955
+      "savedAt": 1798672911262
     },
     "NICEME": {
-      "price": 25.51,
-      "prevClose": 26.2,
+      "price": 25.0,
+      "prevClose": 25.4,
       "exchange": "NSE",
-      "lastTradeTime": 1798572984,
+      "lastTradeTime": 1798672911,
       "marketState": "CLOSED",
-      "savedAt": 1798572984149
+      "savedAt": 1798672911468
     },
     "ODICON": {
-      "price": 17.11,
-      "prevClose": 17.29,
+      "price": 17.03,
+      "prevClose": 17.11,
       "exchange": "NSE",
-      "lastTradeTime": 1798572984,
+      "lastTradeTime": 1798672911,
       "marketState": "CLOSED",
-      "savedAt": 1798572984344
+      "savedAt": 1798672911688
     },
     "ODYTEC": {
-      "price": 65.85,
-      "prevClose": 67.75,
+      "price": 62.56,
+      "prevClose": 65.85,
       "exchange": "BSE",
-      "lastTradeTime": 1798572985,
+      "lastTradeTime": 1798672912,
       "marketState": "CLOSED",
-      "savedAt": 1798572985191
+      "savedAt": 1798672912462
     },
     "OLAELE": {
-      "price": 28.92,
-      "prevClose": 28.06,
+      "price": 27.24,
+      "prevClose": 28.59,
       "exchange": "NSE",
-      "lastTradeTime": 1798572985,
+      "lastTradeTime": 1798672912,
       "marketState": "CLOSED",
-      "savedAt": 1798572985424
+      "savedAt": 1798672912703
     },
     "ONE97": {
-      "price": 1624.8,
-      "prevClose": 1605.0,
+      "price": 1700.0,
+      "prevClose": 1620.2,
       "exchange": "NSE",
-      "lastTradeTime": 1798572985,
+      "lastTradeTime": 1798672912,
       "marketState": "CLOSED",
-      "savedAt": 1798572985646
+      "savedAt": 1798672912907
     },
     "ORIHOT": {
-      "price": 179.89,
-      "prevClose": 178.7,
+      "price": 182.99,
+      "prevClose": 179.89,
       "exchange": "NSE",
-      "lastTradeTime": 1798572985,
+      "lastTradeTime": 1798672913,
       "marketState": "CLOSED",
-      "savedAt": 1798572985906
+      "savedAt": 1798672913164
     },
     "PANBIO": {
-      "price": 369.05,
-      "prevClose": 366.3,
+      "price": 356.2,
+      "prevClose": 369.05,
       "exchange": "NSE",
-      "lastTradeTime": 1798572986,
+      "lastTradeTime": 1798672913,
       "marketState": "CLOSED",
-      "savedAt": 1798572986112
+      "savedAt": 1798672913379
     },
     "PETLNG": {
-      "price": 343.15,
-      "prevClose": 343.4,
+      "price": 335.1,
+      "prevClose": 341.25,
       "exchange": "NSE",
-      "lastTradeTime": 1798572986,
+      "lastTradeTime": 1798672913,
       "marketState": "CLOSED",
-      "savedAt": 1798572986347
+      "savedAt": 1798672913598
     },
     "PHAOFF": {
-      "price": 1.59,
-      "prevClose": 1.57,
+      "price": 1.6,
+      "prevClose": 1.59,
       "exchange": "BSE",
-      "lastTradeTime": 1798572988,
+      "lastTradeTime": 1798672915,
       "marketState": "CLOSED",
-      "savedAt": 1798572988077
+      "savedAt": 1798672915287
     },
     "PHICAR": {
-      "price": 235.7,
-      "prevClose": 237.5,
+      "price": 231.8,
+      "prevClose": 235.7,
       "exchange": "NSE",
-      "lastTradeTime": 1798572988,
+      "lastTradeTime": 1798672915,
       "marketState": "CLOSED",
-      "savedAt": 1798572988352
+      "savedAt": 1798672915509
     },
     "POWTRA": {
-      "price": 131.43,
-      "prevClose": 131.88,
+      "price": 129.52,
+      "prevClose": 131.5,
       "exchange": "NSE",
-      "lastTradeTime": 1798572988,
+      "lastTradeTime": 1798672915,
       "marketState": "CLOSED",
-      "savedAt": 1798572988565
+      "savedAt": 1798672915743
     },
     "PRAENE": {
-      "price": 160.68,
-      "prevClose": 161.19,
+      "price": 157.57,
+      "prevClose": 160.68,
       "exchange": "NSE",
-      "lastTradeTime": 1798572988,
+      "lastTradeTime": 1798672915,
       "marketState": "CLOSED",
-      "savedAt": 1798572988764
+      "savedAt": 1798672915929
     },
     "PRILI": {
-      "price": 589.9,
-      "prevClose": 605.1,
+      "price": 575.85,
+      "prevClose": 592.0,
       "exchange": "NSE",
-      "lastTradeTime": 1798572988,
+      "lastTradeTime": 1798672916,
       "marketState": "CLOSED",
-      "savedAt": 1798572988979
+      "savedAt": 1798672916179
     },
     "PTCIND": {
-      "price": 22.71,
-      "prevClose": 23.48,
+      "price": 22.07,
+      "prevClose": 22.71,
       "exchange": "NSE",
-      "lastTradeTime": 1798572989,
+      "lastTradeTime": 1798672916,
       "marketState": "CLOSED",
-      "savedAt": 1798572989176
+      "savedAt": 1798672916384
     },
     "RAMFOR": {
-      "price": 913.15,
-      "prevClose": 912.5,
+      "price": 882.15,
+      "prevClose": 918.85,
       "exchange": "NSE",
-      "lastTradeTime": 1798572989,
+      "lastTradeTime": 1798672916,
       "marketState": "CLOSED",
-      "savedAt": 1798572989440
+      "savedAt": 1798672916613
     },
     "RATINF": {
-      "price": 23.01,
-      "prevClose": 22.97,
+      "price": 22.13,
+      "prevClose": 23.01,
       "exchange": "NSE",
-      "lastTradeTime": 1798572989,
+      "lastTradeTime": 1798672916,
       "marketState": "CLOSED",
-      "savedAt": 1798572989618
+      "savedAt": 1798672916826
     },
     "RAVHEI": {
-      "price": 38.61,
-      "prevClose": 40.42,
+      "price": 38.25,
+      "prevClose": 37.56,
       "exchange": "NSE",
-      "lastTradeTime": 1798572989,
+      "lastTradeTime": 1798672917,
       "marketState": "CLOSED",
-      "savedAt": 1798572989844
+      "savedAt": 1798672917001
     },
     "RELIND": {
-      "price": 1221.0,
-      "prevClose": 1228.2,
+      "price": 1220.7,
+      "prevClose": 1217.0,
       "exchange": "NSE",
-      "lastTradeTime": 1798572990,
+      "lastTradeTime": 1798672917,
       "marketState": "CLOSED",
-      "savedAt": 1798572990066
+      "savedAt": 1798672917239
     },
     "SARFOO": {
-      "price": 3.18,
-      "prevClose": 3.0,
+      "price": 3.03,
+      "prevClose": 3.16,
       "exchange": "NSE",
-      "lastTradeTime": 1798572991,
+      "lastTradeTime": 1798672918,
       "marketState": "CLOSED",
-      "savedAt": 1798572991263
+      "savedAt": 1798672918422
     },
     "SBICAR": {
-      "price": 530.0,
-      "prevClose": 529.75,
+      "price": 520.7,
+      "prevClose": 530.0,
       "exchange": "NSE",
-      "lastTradeTime": 1798572991,
+      "lastTradeTime": 1798672918,
       "marketState": "CLOSED",
-      "savedAt": 1798572991453
+      "savedAt": 1798672918609
     },
     "SHAAGR": {
-      "price": 0.19,
-      "prevClose": 0.2,
+      "price": 0.18,
+      "prevClose": 0.19,
       "exchange": "BSE",
-      "lastTradeTime": 1798572992,
+      "lastTradeTime": 1798672919,
       "marketState": "CLOSED",
-      "savedAt": 1798572992171
+      "savedAt": 1798672919386
     },
     "SHICEM": {
-      "price": 12.47,
-      "prevClose": 12.62,
+      "price": 12.04,
+      "prevClose": 12.47,
       "exchange": "NSE",
-      "lastTradeTime": 1798572992,
+      "lastTradeTime": 1798672919,
       "marketState": "CLOSED",
-      "savedAt": 1798572992371
+      "savedAt": 1798672919579
     },
     "SINHOT": {
-      "price": 72.98,
-      "prevClose": 73.77,
+      "price": 73.17,
+      "prevClose": 72.98,
       "exchange": "NSE",
-      "lastTradeTime": 1798572992,
+      "lastTradeTime": 1798672919,
       "marketState": "CLOSED",
-      "savedAt": 1798572992612
+      "savedAt": 1798672919801
     },
     "SPESEM": {
-      "price": 68.1,
-      "prevClose": 70.17,
+      "price": 65.29,
+      "prevClose": 68.1,
       "exchange": "NSE",
-      "lastTradeTime": 1798572992,
+      "lastTradeTime": 1798672920,
       "marketState": "CLOSED",
-      "savedAt": 1798572992794
+      "savedAt": 1798672920012
     },
     "STABAN": {
-      "price": 1085.1,
-      "prevClose": 1099.9,
+      "price": 1071.7,
+      "prevClose": 1084.0,
       "exchange": "NSE",
-      "lastTradeTime": 1798572993,
+      "lastTradeTime": 1798672920,
       "marketState": "CLOSED",
-      "savedAt": 1798572993028
+      "savedAt": 1798672920251
     },
     "TANAER": {
-      "price": 254.0,
-      "prevClose": 256.2,
+      "price": 247.25,
+      "prevClose": 254.85,
       "exchange": "NSE",
-      "lastTradeTime": 1798572993,
+      "lastTradeTime": 1798672920,
       "marketState": "CLOSED",
-      "savedAt": 1798572993220
+      "savedAt": 1798672920463
     },
     "TATPOW": {
-      "price": 316.15,
-      "prevClose": 316.5,
+      "price": 326.0,
+      "prevClose": 315.5,
       "exchange": "NSE",
-      "lastTradeTime": 1798572993,
+      "lastTradeTime": 1798672920,
       "marketState": "CLOSED",
-      "savedAt": 1798572993446
+      "savedAt": 1798672920688
     },
     "TATSTE": {
-      "price": 157.95,
-      "prevClose": 158.16,
+      "price": 155.07,
+      "prevClose": 157.49,
       "exchange": "NSE",
-      "lastTradeTime": 1798572993,
+      "lastTradeTime": 1798672921,
       "marketState": "CLOSED",
-      "savedAt": 1798572993674
+      "savedAt": 1798672921000
     },
     "TCS": {
-      "price": 2470.7,
-      "prevClose": 2480.5,
+      "price": 2432.4,
+      "prevClose": 2460.0,
       "exchange": "NSE",
-      "lastTradeTime": 1798572994,
+      "lastTradeTime": 1798672922,
       "marketState": "CLOSED",
-      "savedAt": 1798572994886
+      "savedAt": 1798672922213
     },
     "TEXRAI": {
-      "price": 110.72,
-      "prevClose": 108.52,
+      "price": 112.63,
+      "prevClose": 111.01,
       "exchange": "NSE",
-      "lastTradeTime": 1798572995,
+      "lastTradeTime": 1798672922,
       "marketState": "CLOSED",
-      "savedAt": 1798572995102
+      "savedAt": 1798672922416
     },
     "TRIGLA": {
-      "price": 8.15,
-      "prevClose": 8.4,
+      "price": 7.88,
+      "prevClose": 8.15,
       "exchange": "BSE",
-      "lastTradeTime": 1798572995,
+      "lastTradeTime": 1798672923,
       "marketState": "CLOSED",
-      "savedAt": 1798572995826
+      "savedAt": 1798672923317
     },
     "TRILTD": {
-      "price": 24.33,
-      "prevClose": 24.3,
+      "price": 23.77,
+      "prevClose": 24.34,
       "exchange": "NSE",
-      "lastTradeTime": 1798572996,
+      "lastTradeTime": 1798672923,
       "marketState": "CLOSED",
-      "savedAt": 1798572996036
+      "savedAt": 1798672923564
     },
     "TWISOF": {
       "price": 1.33,
       "prevClose": 1.33,
       "exchange": "LAST",
-      "lastTradeTime": 1798572997,
+      "lastTradeTime": 1798672925,
       "marketState": "CLOSED",
-      "savedAt": 1798572997593
+      "savedAt": 1798672925289
     },
     "UNIBAN": {
-      "price": 196.03,
-      "prevClose": 196.4,
+      "price": 198.46,
+      "prevClose": 195.2,
       "exchange": "NSE",
-      "lastTradeTime": 1798572997,
+      "lastTradeTime": 1798672925,
       "marketState": "CLOSED",
-      "savedAt": 1798572997817
+      "savedAt": 1798672925506
     },
     "UNISPI": {
-      "price": 1315.0,
-      "prevClose": 1325.0,
+      "price": 1309.5,
+      "prevClose": 1313.1,
       "exchange": "NSE",
-      "lastTradeTime": 1798572998,
+      "lastTradeTime": 1798672925,
       "marketState": "CLOSED",
-      "savedAt": 1798572998064
+      "savedAt": 1798672925723
     },
     "VATWAB": {
-      "price": 1830.5,
-      "prevClose": 1814.0,
+      "price": 1801.1,
+      "prevClose": 1830.5,
       "exchange": "NSE",
-      "lastTradeTime": 1798572998,
+      "lastTradeTime": 1798672925,
       "marketState": "CLOSED",
-      "savedAt": 1798572998324
+      "savedAt": 1798672925973
     },
     "VIKMUL": {
-      "price": 1.02,
-      "prevClose": 1.04,
+      "price": 1.0,
+      "prevClose": 1.02,
       "exchange": "NSE",
-      "lastTradeTime": 1798572998,
+      "lastTradeTime": 1798672926,
       "marketState": "CLOSED",
-      "savedAt": 1798572998503
+      "savedAt": 1798672926246
     },
     "WEBENE": {
-      "price": 63.27,
-      "prevClose": 64.0,
+      "price": 60.14,
+      "prevClose": 63.21,
       "exchange": "NSE",
-      "lastTradeTime": 1798572998,
+      "lastTradeTime": 1798672926,
       "marketState": "CLOSED",
-      "savedAt": 1798572998709
+      "savedAt": 1798672926497
     },
     "WELIND": {
-      "price": 267.45,
-      "prevClose": 265.25,
+      "price": 269.6,
+      "prevClose": 267.45,
       "exchange": "NSE",
-      "lastTradeTime": 1798572999,
+      "lastTradeTime": 1798672927,
       "marketState": "CLOSED",
-      "savedAt": 1798572999925
+      "savedAt": 1798672927698
     },
     "YESBAN": {
-      "price": 21.21,
-      "prevClose": 21.2,
+      "price": 22.02,
+      "prevClose": 21.16,
       "exchange": "NSE",
-      "lastTradeTime": 1798573000,
+      "lastTradeTime": 1798672927,
       "marketState": "CLOSED",
-      "savedAt": 1798573000154
+      "savedAt": 1798672927890
     },
     "ZEEENT": {
-      "price": 57.69,
-      "prevClose": 57.65,
+      "price": 53.83,
+      "prevClose": 57.69,
       "exchange": "NSE",
-      "lastTradeTime": 1798573000,
+      "lastTradeTime": 1798672928,
       "marketState": "CLOSED",
-      "savedAt": 1798573000431
+      "savedAt": 1798672928101
     },
     "ZEEMED": {
-      "price": 6.11,
-      "prevClose": 6.12,
+      "price": 6.0,
+      "prevClose": 6.11,
       "exchange": "NSE",
-      "lastTradeTime": 1798573000,
+      "lastTradeTime": 1798672928,
       "marketState": "CLOSED",
-      "savedAt": 1798573000642
+      "savedAt": 1798672928357
     },
     "ZOMLIM": {
-      "price": 412.35,
-      "prevClose": 411.0,
+      "price": 413.5,
+      "prevClose": 411.45,
       "exchange": "NSE",
-      "lastTradeTime": 1798573000,
+      "lastTradeTime": 1798672928,
       "marketState": "CLOSED",
-      "savedAt": 1798573000890
+      "savedAt": 1798672928575
     },
     "ZUAAGR": {
-      "price": 175.62,
-      "prevClose": 179.4,
+      "price": 170.49,
+      "prevClose": 175.45,
       "exchange": "NSE",
-      "lastTradeTime": 1798573001,
+      "lastTradeTime": 1798672928,
       "marketState": "CLOSED",
-      "savedAt": 1798573001108
+      "savedAt": 1798672928755
     }
   },
-  "savedAt": "2026-12-29T19:36:41.108460+00:00",
+  "savedAt": "2026-12-30T23:22:08.755673+00:00",
   "source": "github-actions"
 }
